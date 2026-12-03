@@ -1,7 +1,7 @@
 Source Code
 
 ---
-title: "24BSE1211-C: Vector Calculus, Ordinary and Partial Differential Equations"
+"24BSE1211-C: Vector Calculus, Ordinary and Partial Differential Equations"
 subtitle: "Interactive Theory-Companion & Computational Mathematics Manual (Structural, Civil & Allied Branches)"
 author: "Department of Mathematics | Saintgits College of Engineering (Autonomous)"
 date: last-modified
